@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ENT 200 Quiz - Gujrat Buddy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>🏥 ENT 200 Practice Quiz</h2>
+  <div id="errorBox"></div>
+  <div id="questionBox">Loading questions...</div>
+  <div id="optionsBox"></div>
+
+  <div class="nav">
+    <button onclick="prevQ()" id="prevBtn" disabled>← Back</button>
+    <span id="progress">Q <span id="currentQ">1</span> / <span id="totalQ">200</span></span>
+    <button onclick="nextQ()" id="nextBtn" disabled>Next →</button>
+  </div>
+
+  <div class="jump-center">
+    <input type="number" id="jumpInput" placeholder="Jump to Q#" min="1" max="200">
+    <button onclick="jumpQ()">GO</button>
+  </div>
+
+  <hr>
+  <div class="footer">
+    <p><strong>👨‍💻 Developed By Gujrat Buddy</strong></p>
+    <p>Officially Created By <strong>Prashant Vala</strong></p>
+    <p class="disclaimer">
+      ⚠️ Disclaimer: Not official Q&A. Developer not responsible for disputes.
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
